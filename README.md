@@ -92,26 +92,6 @@ cmake --build . --config Release
 Release\453-skeleton.exe
 ```
 
-### Windows (MinGW)
-
-```bash
-# Navigate to project directory
-cd "Pirate Ship battle"
-
-# Create build directory
-mkdir build
-cd build
-
-# Generate MinGW makefiles
-cmake .. -G "MinGW Makefiles"
-
-# Build the project
-cmake --build .
-
-# Run the game
-453-skeleton.exe
-```
-
 ## How to Play
 
 ### Controls
